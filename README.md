@@ -6,10 +6,10 @@
   </p>
 
   <p>
-    <a href="https://linkedin.com/in/ahmed-louay-araour"><img src="https://img.shields.io/badge/LinkedIn-09090B?style=for-the-badge&logo=linkedin&logoColor=10B981" alt="LinkedIn" /></a>
-    <a href="https://alienbtw.github.io/ahmedlouay-portfolio/"><img src="https://img.shields.io/badge/Portfolio-09090B?style=for-the-badge&logo=vercel&logoColor=10B981" alt="Portfolio" /></a>
-    <a href="mailto:ahmedlouay.araour@gmail.com"><img src="https://img.shields.io/badge/Email-09090B?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" /></a>
-    <img src="https://komarev.com/ghpvc/?username=AlienBTw&label=Views&color=10B981&style=for-the-badge" alt="Profile Views" />
+    <a href="https://linkedin.com/in/ahmed-louay-araour"><img src="https://img.shields.io/badge/LinkedIn-1E1E2E?style=for-the-badge&logo=linkedin&logoColor=CBA6F7" alt="LinkedIn" /></a>
+    <a href="https://alienbtw.github.io/ahmedlouay-portfolio/"><img src="https://img.shields.io/badge/Portfolio-1E1E2E?style=for-the-badge&logo=vercel&logoColor=CBA6F7" alt="Portfolio" /></a>
+    <a href="mailto:ahmedlouay.araour@gmail.com"><img src="https://img.shields.io/badge/Email-1E1E2E?style=for-the-badge&logo=gmail&logoColor=FAB387" alt="Email" /></a>
+    <img src="https://komarev.com/ghpvc/?username=AlienBTw&label=Views&color=CBA6F7&style=for-the-badge" alt="Profile Views" />
   </p>
 </div>
 
@@ -40,19 +40,19 @@ Engineering student at **ESPRIT** (Tunisia) focused on **Software Engineering, A
 ### Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-09090B?style=flat-square&logo=python&logoColor=10B981" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-09090B?style=flat-square&logo=typescript&logoColor=10B981" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-09090B?style=flat-square&logo=javascript&logoColor=10B981" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Rust-09090B?style=flat-square&logo=rust&logoColor=10B981" alt="Rust" />
-  <img src="https://img.shields.io/badge/C++-09090B?style=flat-square&logo=cplusplus&logoColor=10B981" alt="C++" />
-  <img src="https://img.shields.io/badge/Dart-09090B?style=flat-square&logo=dart&logoColor=10B981" alt="Dart" />
-  <img src="https://img.shields.io/badge/PyTorch-09090B?style=flat-square&logo=pytorch&logoColor=10B981" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-09090B?style=flat-square&logo=tensorflow&logoColor=10B981" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/React-09090B?style=flat-square&logo=react&logoColor=10B981" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-09090B?style=flat-square&logo=node.js&logoColor=10B981" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-09090B?style=flat-square&logo=postgresql&logoColor=10B981" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-09090B?style=flat-square&logo=docker&logoColor=10B981" alt="Docker" />
-  <img src="https://img.shields.io/badge/AWS-09090B?style=flat-square&logo=amazon-aws&logoColor=10B981" alt="AWS" />
+  <img src="https://img.shields.io/badge/Python-1E1E2E?style=flat-square&logo=python&logoColor=CBA6F7" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-1E1E2E?style=flat-square&logo=typescript&logoColor=CBA6F7" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-1E1E2E?style=flat-square&logo=javascript&logoColor=FAB387" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Rust-1E1E2E?style=flat-square&logo=rust&logoColor=FAB387" alt="Rust" />
+  <img src="https://img.shields.io/badge/C++-1E1E2E?style=flat-square&logo=cplusplus&logoColor=CBA6F7" alt="C++" />
+  <img src="https://img.shields.io/badge/Dart-1E1E2E?style=flat-square&logo=dart&logoColor=CBA6F7" alt="Dart" />
+  <img src="https://img.shields.io/badge/PyTorch-1E1E2E?style=flat-square&logo=pytorch&logoColor=FAB387" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-1E1E2E?style=flat-square&logo=tensorflow&logoColor=FAB387" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/React-1E1E2E?style=flat-square&logo=react&logoColor=CBA6F7" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-1E1E2E?style=flat-square&logo=node.js&logoColor=CBA6F7" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-1E1E2E?style=flat-square&logo=postgresql&logoColor=CBA6F7" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-1E1E2E?style=flat-square&logo=docker&logoColor=CBA6F7" alt="Docker" />
+  <img src="https://img.shields.io/badge/AWS-1E1E2E?style=flat-square&logo=amazon-aws&logoColor=FAB387" alt="AWS" />
 </p>
 
 ---
@@ -60,7 +60,7 @@ Engineering student at **ESPRIT** (Tunisia) focused on **Software Engineering, A
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=AlienBTw&theme=dark&hide_border=true&background=09090B&stroke=10B981&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=A1A1AA&dates=71717A" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=AlienBTw&theme=catppuccin-mocha&hide_border=true&background=1E1E2E&stroke=CBA6F7&ring=CBA6F7&fire=FAB387&currStreakLabel=CBA6F7&sideLabels=CDD6F4&dates=A6ADC8" alt="GitHub Streak" />
 </div>
 
 <div align="center">
