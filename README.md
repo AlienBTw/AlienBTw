@@ -6,10 +6,10 @@
   </p>
 
   <p>
-    <a href="https://linkedin.com/in/ahmed-louay-araour"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://alienbtw.github.io/ahmedlouay-portfolio/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="mailto:ahmedlouay.araour@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <img src="https://komarev.com/ghpvc/?username=AlienBTw&label=Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+    <a href="https://linkedin.com/in/ahmed-louay-araour"><img src="https://img.shields.io/badge/LinkedIn-09090B?style=for-the-badge&logo=linkedin&logoColor=10B981" alt="LinkedIn" /></a>
+    <a href="https://alienbtw.github.io/ahmedlouay-portfolio/"><img src="https://img.shields.io/badge/Portfolio-09090B?style=for-the-badge&logo=vercel&logoColor=10B981" alt="Portfolio" /></a>
+    <a href="mailto:ahmedlouay.araour@gmail.com"><img src="https://img.shields.io/badge/Email-09090B?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" /></a>
+    <img src="https://komarev.com/ghpvc/?username=AlienBTw&label=Views&color=10B981&style=for-the-badge" alt="Profile Views" />
   </p>
 </div>
 
@@ -39,18 +39,28 @@ Engineering student at **ESPRIT** (Tunisia) focused on **Software Engineering, A
 
 ### Tech Stack
 
-- **Languages:** Python, TypeScript, JavaScript, Rust, C++, Java, Dart, Shell
-- **AI / ML:** PyTorch, TensorFlow, Scikit-Learn, Pandas, NumPy, Ollama, Multimodal &amp; Agentic Workflows
-- **Web &amp; App:** React, Node.js, Express, Django, Flask, Tailwind CSS
-- **Data &amp; Infra:** PostgreSQL, MongoDB, MySQL, Docker, AWS, GitHub Actions
+<p>
+  <img src="https://img.shields.io/badge/Python-09090B?style=flat-square&logo=python&logoColor=10B981" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-09090B?style=flat-square&logo=typescript&logoColor=10B981" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-09090B?style=flat-square&logo=javascript&logoColor=10B981" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Rust-09090B?style=flat-square&logo=rust&logoColor=10B981" alt="Rust" />
+  <img src="https://img.shields.io/badge/C++-09090B?style=flat-square&logo=cplusplus&logoColor=10B981" alt="C++" />
+  <img src="https://img.shields.io/badge/Dart-09090B?style=flat-square&logo=dart&logoColor=10B981" alt="Dart" />
+  <img src="https://img.shields.io/badge/PyTorch-09090B?style=flat-square&logo=pytorch&logoColor=10B981" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-09090B?style=flat-square&logo=tensorflow&logoColor=10B981" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/React-09090B?style=flat-square&logo=react&logoColor=10B981" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-09090B?style=flat-square&logo=node.js&logoColor=10B981" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-09090B?style=flat-square&logo=postgresql&logoColor=10B981" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-09090B?style=flat-square&logo=docker&logoColor=10B981" alt="Docker" />
+  <img src="https://img.shields.io/badge/AWS-09090B?style=flat-square&logo=amazon-aws&logoColor=10B981" alt="AWS" />
+</p>
 
 ---
 
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlienBTw&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlienBTw&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=AlienBTw&theme=dark&hide_border=true&background=09090B&stroke=10B981&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=A1A1AA&dates=71717A" alt="GitHub Streak" />
 </div>
 
 <div align="center">
