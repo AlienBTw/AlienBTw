@@ -17,7 +17,7 @@
 
 ### About Me
 
-Engineering student at **ESPRIT** (Tunisia) focused on **Software Engineering, AI/ML, and Systems**. I build agentic developer tools, multimodal AI pipelines, and high-performance desktop/web applications.
+**Computer Science Engineer** focused on **Software Engineering, AI/ML, and Systems**. I build agentic developer tools, multimodal AI pipelines, and high-performance desktop/web applications, with experience in full-stack web, MLOps, data engineering, and applied computer vision (Python, TypeScript, Rust).
 
 - **Current focus:** Sovereign AI agent harnesses, multimodal vision/3D pipelines, and Rust/TypeScript systems.
 - **Background:** Full-stack web, MLOps, data engineering, and applied computer vision.
