@@ -24,6 +24,30 @@
 
 ---
 
+### Open-Source Contributions
+
+<!-- OSS_CONTRIBUTIONS:START -->
+<p align="left">
+  <a href="https://github.com/pytorch/pytorch/commits?author=AlienBTw"><img src="https://img.shields.io/badge/PyTorch-2%20PRs-1E1E2E?style=for-the-badge&labelColor=1E1E2E&color=313244&logo=pytorch&logoColor=EE4C2C" alt="PyTorch: 2 merged" /></a>
+  <a href="https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3AAlienBTw"><img src="https://img.shields.io/badge/Transformers-1%20PR-1E1E2E?style=for-the-badge&labelColor=1E1E2E&color=313244&logo=huggingface&logoColor=FFD21E" alt="Transformers: 1 merged" /></a>
+  <a href="https://github.com/pytorch/executorch/pulls?q=is%3Apr+is%3Amerged+author%3AAlienBTw"><img src="https://img.shields.io/badge/ExecuTorch-1%20PR-1E1E2E?style=for-the-badge&labelColor=1E1E2E&color=313244&logo=pytorch&logoColor=EE4C2C" alt="ExecuTorch: 1 merged" /></a>
+</p>
+
+<details>
+<summary>View 4 merged/landed PRs</summary>
+
+| Date | PR | Title |
+| :--- | :--- | :--- |
+| 2026-12-27 | [pytorch/pytorch#208110](https://github.com/pytorch/pytorch/pull/208110) | [fx] Avoid quadratic subgraph name probing and nested nn.Module repatching in make_fx |
+| 2026-12-26 | [pytorch/pytorch#208109](https://github.com/pytorch/pytorch/pull/208109) | [decomp] Preserve memory format in channel_shuffle and register native_channel_shuffle |
+| 2026-12-23 | [huggingface/transformers#51772](https://github.com/huggingface/transformers/pull/51772) | Add Qwen2 to the GGUF loading path |
+| 2026-12-07 | [pytorch/executorch#26103](https://github.com/pytorch/executorch/pull/26103) | [exir] Decompose aten.bernoulli.p into rand < p |
+
+</details>
+<!-- OSS_CONTRIBUTIONS:END -->
+
+---
+
 ### Featured Projects
 
 | Project | Description | Stack |
