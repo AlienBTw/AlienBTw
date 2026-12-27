@@ -141,23 +141,20 @@ def _escape_md_cell(text: str) -> str:
     return text.replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
 
 
-def _badge_for_repo(repo: str, count: int, username: str) -> str:
+def _badge_for_repo(repo: str, username: str) -> str:
     label, logo, logo_color = KNOWN_REPOS.get(
         repo.lower(), (repo.split("/")[-1], "github", "CDD6F4")
     )
     encoded_label = _escape_badge_text(label)
-    suffix = "PR" if count == 1 else "PRs"
-    encoded_msg = _escape_badge_text(f"{count} {suffix}")
     img_url = (
-        f"https://img.shields.io/badge/{encoded_label}-{encoded_msg}-1E1E2E"
-        f"?style=for-the-badge&labelColor=1E1E2E&color=313244"
-        f"&logo={urllib.parse.quote(logo, safe='')}&logoColor={logo_color}"
+        f"https://img.shields.io/badge/{encoded_label}-1E1E2E"
+        f"?style=for-the-badge&logo={urllib.parse.quote(logo, safe='')}&logoColor={logo_color}"
     )
     if repo.lower() in COMMIT_LANDED_REPOS:
         link_url = f"https://github.com/{repo}/commits?author={username}"
     else:
         link_url = f"https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3A{username}"
-    return f'<a href="{link_url}"><img src="{img_url}" alt="{label}: {count} merged" /></a>'
+    return f'<a href="{link_url}"><img src="{img_url}" alt="{label}" /></a>'
 
 
 def render_section(contributions: list[Contribution], username: str) -> str:
@@ -170,11 +167,9 @@ def render_section(contributions: list[Contribution], username: str) -> str:
 
     sorted_repos = sorted(by_repo.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))
     badges = "\n  ".join(
-        _badge_for_repo(repo, len(items), username) for repo, items in sorted_repos
+        _badge_for_repo(repo, username) for repo, _ in sorted_repos
     )
 
-    total = len(contributions)
-    pr_word = "PR" if total == 1 else "PRs"
     rows = []
     for c in sorted(contributions, key=lambda x: (x.date, x.repo.lower(), x.number), reverse=True):
         rows.append(
@@ -195,7 +190,7 @@ def render_section(contributions: list[Contribution], username: str) -> str:
             "</p>",
             "",
             "<details>",
-            f"<summary>View {total} merged/landed {pr_word}</summary>",
+            "<summary>View merged/landed PRs</summary>",
             "",
             table,
             "",

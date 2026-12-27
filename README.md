@@ -28,13 +28,13 @@
 
 <!-- OSS_CONTRIBUTIONS:START -->
 <p align="left">
-  <a href="https://github.com/pytorch/pytorch/commits?author=AlienBTw"><img src="https://img.shields.io/badge/PyTorch-2%20PRs-1E1E2E?style=for-the-badge&labelColor=1E1E2E&color=313244&logo=pytorch&logoColor=EE4C2C" alt="PyTorch: 2 merged" /></a>
-  <a href="https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3AAlienBTw"><img src="https://img.shields.io/badge/Transformers-1%20PR-1E1E2E?style=for-the-badge&labelColor=1E1E2E&color=313244&logo=huggingface&logoColor=FFD21E" alt="Transformers: 1 merged" /></a>
-  <a href="https://github.com/pytorch/executorch/pulls?q=is%3Apr+is%3Amerged+author%3AAlienBTw"><img src="https://img.shields.io/badge/ExecuTorch-1%20PR-1E1E2E?style=for-the-badge&labelColor=1E1E2E&color=313244&logo=pytorch&logoColor=EE4C2C" alt="ExecuTorch: 1 merged" /></a>
+  <a href="https://github.com/pytorch/pytorch/commits?author=AlienBTw"><img src="https://img.shields.io/badge/PyTorch-1E1E2E?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" /></a>
+  <a href="https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3AAlienBTw"><img src="https://img.shields.io/badge/Transformers-1E1E2E?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Transformers" /></a>
+  <a href="https://github.com/pytorch/executorch/pulls?q=is%3Apr+is%3Amerged+author%3AAlienBTw"><img src="https://img.shields.io/badge/ExecuTorch-1E1E2E?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="ExecuTorch" /></a>
 </p>
 
 <details>
-<summary>View 4 merged/landed PRs</summary>
+<summary>View merged/landed PRs</summary>
 
 | Date | PR | Title |
 | :--- | :--- | :--- |
